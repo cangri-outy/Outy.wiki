@@ -1,48 +1,42 @@
 # Automatic Updates
 
-OutyDS uses GitHub Releases as its update source.
+OutyDS includes an integrated update checker that connects directly to GitHub. You do not need Google Play or a separate updater application.
 
-## Repository configuration
+Updates are distributed through the official OutyDS GitHub repository.
 
-GitHub repository:
+## 1. Official Update Source
 
-`camionagiu2022-bit/Outy`
+**GitHub Repository:**
 
-Latest release API:
+https://github.com/cangri-outy/Outy
 
-https://api.github.com/repos/camionagiu2022-bit/Outy/releases/latest
+**Latest Release:**
 
-## Configure Outy
+https://github.com/cangri-outy/Outy/releases/latest
+
+**Latest APK download:**
+
+https://github.com/cangri-outy/Outy/releases/latest/download/OutyDS_1.95.apk
+
+The latest release page always shows the newest published version. The direct APK link above is version-specific and must be updated if the APK filename changes.
+
+## 2. Configure Automatic Updates
 
 1. Open OutyDS.
-2. Navigate to Settings.
-3. Open Updates.
-4. Enter `camionagiu2022-bit/Outy`.
-5. Enable Check at start.
-6. Select Check now to test.
+2. Open **Settings**.
+3. Navigate to **Updates**.
+4. Enter the GitHub repository:
 
-## Publishing a new version
+   `cangri-outy/Outy`
 
-Each new release must contain:
+5. Enable **Check for updates at startup**, if available.
+6. Tap **Check now** to perform a manual check.
 
-- A correctly versioned APK.
-- The original application signing certificate.
-- The same Android application package name.
-- A higher Android version code.
-- A GitHub Release with the APK attached.
+Once configured, OutyDS uses the GitHub repository to check whether a newer version is available.
 
-## Installing updates
+## 3. How the Update Process Works
 
-When Outy detects a newer release:
+The integrated updater is designed to:
 
-1. It displays the available version.
-2. The user selects Update.
-3. Outy downloads the APK.
-4. Android opens its package installer.
-5. The user confirms installation.
-
-Android requires user confirmation for normal APK installations.
-
-## Important
-
-Never uninstall the previous version before installing an update. A compatible signed update should install over the existing application.
+1. Connect to the configured GitHub repository.
+2. Check
