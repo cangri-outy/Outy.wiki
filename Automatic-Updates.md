@@ -1,84 +1,133 @@
 # Automatic Updates
 
-OutyDS includes a GitHub-based update checker.
+OutyDS includes an integrated update checker that connects directly to GitHub. You do not need Google Play or a separate updater application.
 
-The update source is the official OutyDS repository.
+Updates are distributed through the official OutyDS GitHub repository.
 
-## 1. GitHub repository
+## 1. Official Update Source
 
-Repository:
+**GitHub Repository:**
 
-https://github.com/camionagiu2022-bit/Outy
+https://github.com/cangri-outy/Outy
 
-Latest release:
+**Latest Release:**
 
-https://github.com/camionagiu2022-bit/Outy/releases/latest
+https://github.com/cangri-outy/Outy/releases/latest
 
-Latest release API:
+**Latest APK download:**
 
-https://api.github.com/repos/camionagiu2022-bit/Outy/releases/latest
+https://github.com/cangri-outy/Outy/releases/latest/download/OutyDS_1.95.apk
 
-## 2. Configure the updater
+The latest release page always shows the newest published version. The direct APK link above is version-specific and must be updated if the APK filename changes.
+
+## 2. Configure Automatic Updates
 
 1. Open OutyDS.
-2. Open Settings.
-3. Select Updates.
-4. Enter the repository in this format:
+2. Open **Settings**.
+3. Navigate to **Updates**.
+4. Enter the GitHub repository:
 
-`camionagiu2022-bit/Outy`
+   `cangri-outy/Outy`
 
-5. Enable Check at startup if desired.
-6. Select Check now.
+5. Enable **Check for updates at startup**, if available.
+6. Tap **Check now** to perform a manual check.
 
-## 3. Checking for a new version
+Once configured, OutyDS uses the GitHub repository to check whether a newer version is available.
 
-OutyDS checks the latest GitHub release and compares its version with the installed application version.
+## 3. How the Update Process Works
 
-If no newer version is available, the application displays:
+The integrated updater is designed to:
 
-"I already have the latest version."
+1. Connect to the configured GitHub repository.
+2. Check the latest published release.
+3. Compare the available version with the installed version.
+4. Notify the user when a newer version is available.
+5. Download the APK.
+6. Show download progress.
+7. Open the Android package installer.
 
-If a newer compatible release is detected, the application can proceed to the download and installation process.
+You must approve the installation through Android. Normal Android applications cannot silently install their own updates without special system privileges.
 
-## 4. Publishing a new release
+## 4. Installing an Update
 
-Every new APK release must satisfy these requirements:
+When OutyDS detects a newer version:
 
-- Use the original application package name.
-- Be signed with the original signing certificate.
-- Have an appropriate higher Android version code.
-- Have the correct application version.
-- Be attached to the GitHub Release.
-- Use the expected APK filename.
+1. Start the update from the notification or update screen.
+2. Wait for the APK download to finish.
+3. Android may ask you to allow OutyDS to install unknown apps. Enable this permission if prompted.
+4. Review the Android installation screen.
+5. Tap **Install**.
+6. Open OutyDS after installation.
 
-Do not simply rename an old APK to a newer version number.
+Your existing app data should remain available when the new APK is installed as an update, provided it uses the same application package and signing certificate.
 
-## 5. Installation
+## 5. Important Compatibility Requirements
 
-Android controls installation of downloaded APK files.
+For an update to install over an existing OutyDS installation:
 
-The user may need to:
+- The application package name must remain the same.
+- Every release must be signed with the same original signing key.
+- The new version must have a higher Android version code.
+- The APK must be compatible with the device's Android version.
 
-1. Allow installation from the relevant source.
-2. Open the Android installer.
-3. Confirm the update.
+If the signing certificate changes, Android will normally refuse to install the update over the existing installation.
 
-Normal Android applications cannot silently install updates without the required device privileges.
+**Do not uninstall OutyDS before updating**, because uninstalling may erase locally stored application data.
 
-## 6. Update troubleshooting
+## 6. How New Releases Are Published
 
-If OutyDS reports that no update is available:
+OutyDS updates are distributed using GitHub Releases.
 
-- Check the latest GitHub release.
-- Confirm the release is published, not a draft.
-- Confirm the APK is attached.
-- Check the version comparison.
-- Confirm the repository is entered correctly.
+The release process is:
 
-If the download succeeds but installation fails, check the package name, signing certificate and version code.
+1. Prepare the new APK.
+2. Open the OutyDS GitHub repository.
+3. Create a new release.
+4. Assign a new version tag, for example `v1.96`.
+5. Add release notes describing the changes.
+6. Upload the APK file as a release asset.
+7. Publish the release.
 
-## 7. Official downloads
+Once a release is published, the updater can detect it during its next check, provided the release format and version information match what the installed updater expects.
 
-Always download OutyDS from:
+## 7. Troubleshooting
 
-https://github.com/camionagiu2022-bit/Outy/releases/latest
+**OutyDS says I already have the latest version**
+
+- Check that the correct repository is configured: `cangri-outy/Outy`.
+- Make sure the new release is published, not saved as a draft.
+- Check that the new release version is higher than your installed version.
+- Try **Check now** again.
+
+**Download does not start**
+
+- Check your internet connection.
+- Verify that the GitHub release contains an APK asset.
+- Check that the release asset filename matches the updater's expected download method.
+
+**Android refuses to install the update**
+
+- Verify that the APK is signed with the same certificate as the installed version.
+- Check that the version code is higher.
+- Allow installation from OutyDS if Android requests permission.
+- Do not uninstall the existing application as a workaround.
+
+**Update downloads but installation fails**
+
+- Check that the APK downloaded completely.
+- Make sure there is enough free storage.
+- Confirm that the APK is compatible with your Android device.
+
+## 8. Update History
+
+All published versions and their release notes are available here:
+
+https://github.com/cangri-outy/Outy/releases
+
+Check this page to see what has changed between versions.
+
+---
+
+**OutyDS — Updates directly from GitHub.**
+
+No Google Play. No separate updater app. You remain in control of installation.
