@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**OUTYDS — MITSUBISHI OUTLANDER PHEV**
+**OUTYDS | MITSUBISHI OUTLANDER PHEV**
 
 *Your vehicle. Your data. Your control.*
 
-[[Download the latest version](https://github.com/camionagiu2022-bit/Outy/releases/latest)](https://github.com/camionagiu2022-bit/Outy/releases/latest) · [[GitHub Repository](https://github.com/camionagiu2022-bit/Outy)](https://github.com/camionagiu2022-bit/Outy)
+[[Download Latest Version](https://github.com/cangri-outy/Outy/releases/latest)](https://github.com/cangri-outy/Outy/releases/latest) · [[GitHub Repository](https://github.com/cangri-outy/Outy)](https://github.com/cangri-outy/Outy) · [[Release History](https://github.com/cangri-outy/Outy/releases)](https://github.com/cangri-outy/Outy/releases)
 
-Made for Outlander PHEV owners.
+Documentation and updates maintained by the OutyDS project.
 
 **Drive smart. Stay informed.**
 
