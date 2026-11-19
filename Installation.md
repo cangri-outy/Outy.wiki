@@ -1,70 +1,60 @@
 # Installation
 
-This page explains how to download and install OutyDS on an Android phone.
+OutyDS is an Android application designed for the Mitsubishi Outlander PHEV. It connects to the vehicle using a compatible Bluetooth OBD-II adapter and provides access to vehicle information, battery data and diagnostic features.
+
+You can download OutyDS directly from GitHub. Google Play is not required.
 
 ## 1. Download OutyDS
 
-Open the official GitHub Releases page:
+**Official GitHub repository:**
 
-https://github.com/camionagiu2022-bit/Outy/releases/latest
+https://github.com/cangri-outy/Outy
 
-Download the latest APK asset.
+**Download the latest version:**
 
-The APK filename follows this format:
+https://github.com/cangri-outy/Outy/releases/latest
 
-`OutyDS_x.xx.apk`
+1. Open the latest release page.
+2. Find the **Assets** section.
+3. Tap the OutyDS `.apk` file.
+4. Wait for the download to finish.
 
-Only download APK files from the official OutyDS repository.
+Always download APK files from the official OutyDS repository.
 
-## 2. Allow APK installation
+## 2. Install the APK
 
-Android may prevent installation from a browser or file manager.
+After downloading the APK:
 
-If Android displays an installation permission message:
+1. Open your Android **Files** or **Downloads** application.
+2. Locate the downloaded OutyDS APK.
+3. Tap the APK file.
+4. If Android displays a security warning, open **Settings** from that warning.
+5. Allow your browser or file manager to install unknown apps.
+6. Return to the installer.
+7. Tap **Install**.
+8. Wait for installation to complete.
+9. Tap **Open**.
 
-1. Open the Android settings option displayed in the message.
-2. Allow installation from the application you used to download the APK.
-3. Return to the downloaded APK.
+The exact wording of the Android security prompts may differ depending on your phone and Android version.
 
-The exact menu name depends on your Android version.
+## 3. First Launch
 
-## 3. Install the application
+When opening OutyDS for the first time:
 
-1. Open the downloaded APK.
-2. Review the Android installation prompt.
-3. Select Install.
-4. Wait for installation to complete.
-5. Open OutyDS.
+1. Allow the permissions requested by the application.
+2. Open the application and familiarise yourself with its main screen.
+3. If you intend to use Bluetooth OBD communication, make sure Bluetooth is enabled.
+4. Pair your OBD-II adapter with your Android phone if required.
+5. Open the relevant OutyDS connection screen and select your adapter.
 
-## 4. First launch
+Some features may require additional permissions or a compatible OBD-II adapter.
 
-On the first launch, Android may request permissions.
+## 4. Recommended OBD-II Adapter
 
-Grant only the permissions required for the features you intend to use, such as Bluetooth connectivity.
+OutyDS is intended to communicate with the Mitsubishi Outlander PHEV through a compatible Bluetooth OBD-II adapter.
 
-Some Android versions also require nearby-device or location permissions for Bluetooth scanning.
+An ELM327-compatible adapter, such as a vGate Bluetooth adapter, may be used where supported by the relevant OutyDS feature.
 
-## 5. Updating an existing installation
+**Important:** Not every adapter advertised as ELM327 is fully compatible. Connection quality and supported vehicle data can vary between adapters.
 
-If you already have OutyDS installed:
-
-1. Download the newer APK.
-2. Open it.
-3. Select Install or Update.
-4. Wait for Android to finish.
-
-Do not uninstall the previous version before updating.
-
-An in-place update requires the same application package name, compatible signing certificate and a suitable version code.
-
-## 6. Installation problems
-
-If Android reports that the application cannot be installed, check:
-
-- Whether the APK download completed.
-- Whether the APK is compatible with your Android version.
-- Whether the package name is unchanged.
-- Whether the signing certificate matches the installed application.
-- Whether the new version code is higher.
-
-See [[Troubleshooting](https://github.com/camionagiu2022-bit/Outy/wiki/Troubleshooting)](Troubleshooting).
+## 5. Updating
