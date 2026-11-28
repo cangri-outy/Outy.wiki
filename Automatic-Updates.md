@@ -14,11 +14,11 @@ https://github.com/cangri-outy/Outy
 
 https://github.com/cangri-outy/Outy/releases/latest
 
-**Latest APK download:**
+**All releases:**
 
-https://github.com/cangri-outy/Outy/releases/latest/download/OutyDS_1.95.apk
+https://github.com/cangri-outy/Outy/releases
 
-The latest release page always shows the newest published version. The direct APK link above is version-specific and must be updated if the APK filename changes.
+The latest release page always shows the newest published version. Download the APK from the **Assets** list of that page; the file name contains the version number, so there is no fixed direct link.
 
 ## 2. Configure Automatic Updates
 
@@ -42,9 +42,10 @@ The integrated updater is designed to:
 2. Check the latest published release.
 3. Compare the available version with the installed version.
 4. Notify the user when a newer version is available.
-5. Download the APK.
+5. Download the APK and the `SHA256SUMS` file of the release.
 6. Show download progress.
-7. Open the Android package installer.
+7. Check the APK against `SHA256SUMS`, and check its package name, version code and signing certificate.
+8. Open the Android package installer only if these checks pass.
 
 You must approve the installation through Android. Normal Android applications cannot silently install their own updates without special system privileges.
 
@@ -83,9 +84,9 @@ The release process is:
 1. Prepare the new APK.
 2. Open the OutyDS GitHub repository.
 3. Create a new release.
-4. Assign a new version tag, for example `v1.96`.
+4. Assign a new version tag, for example `v.1.97`.
 5. Add release notes describing the changes.
-6. Upload the APK file as a release asset.
+6. Upload the APK file (`OutyDS_<version>.apk`) and the `SHA256SUMS` file as release assets, with exactly these names.
 7. Publish the release.
 
 Once a release is published, the updater can detect it during its next check, provided the release format and version information match what the installed updater expects.
@@ -102,8 +103,8 @@ Once a release is published, the updater can detect it during its next check, pr
 **Download does not start**
 
 - Check your internet connection.
-- Verify that the GitHub release contains an APK asset.
-- Check that the release asset filename matches the updater's expected download method.
+- Verify that the GitHub release contains an APK asset and a file named exactly `SHA256SUMS`.
+- If the update is refused after the download, the APK did not match `SHA256SUMS` or the package, version code or signing certificate check failed.
 
 **Android refuses to install the update**
 
